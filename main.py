@@ -2,8 +2,8 @@
 from pathlib import Path
 
 LINE = (
-    "Hire me: I read the whole brief, ship early, and never blame "
-    "the training data when the tests fail."
+    "Hire me: I read the full brief, ship before deadline, and debug my "
+    "own output instead of blaming your training data."
 )
 assert 1 <= len(LINE) <= 160, len(LINE)
 
